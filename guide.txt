@@ -1,0 +1,7 @@
+1. chạy app bằng main.exe
+2. nếu muốn thay đổi tài khoản linkdedin, xóa linkdein_session.json
+sau đó chuột phải vào login.py, bấm chọn open in terminal, gõ py login.py
+cửa sổ google hiện ra và bạn tiến hành đăng nhập tài khoản linkedin
+bấm enter ở cửa sổ terminal để lưu linkdein_session mới
+3. app sẽ hỏi bạn chọn công ty ở địa điểm nào, ngành gì, bao nhiêu trang crawl
+gõ done để hoàn thành việc chọn filter địa điểm và ngành
